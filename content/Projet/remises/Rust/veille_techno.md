@@ -9,7 +9,7 @@ Pour commencer, ntore recherche, nous avons choisi de comparer les résultats fo
 >[!info]
 >Explique, en termes simple et structuré, comment Rust est plus efficace pour la sécurité de la mémoire dans un projet au lieu  d'autres languages de programmation dans les projets de type  système d'exploitation ou dans  le backend d'un projet .
 ## Réponse du modèle (Claude):
->[!info]- hallo
+>[!info]-
 >Rust et la sécurité mémoire : pourquoi c'est plus efficace
 >1. Le problème de départ
 >
