@@ -7,6 +7,13 @@ Rust est un langage de programmation développé par Graydon Hoare, un employé 
 
 Il est considérer comme le meilleur langage de programmation dans la sécurité mémoire.
 
+>[!tip]- Installation
+> Lien d'installation de rust : https://rust-lang.org/tools/install/
+>
+>Lien de la documentation rust: https://doc.rust-lang.org/book/
+>
+> Installer l'extension sur vs code: rust-analyzer
+
 ## Une gestion de la mémoire manuelle
 
 
@@ -72,7 +79,22 @@ Votre choix: 3
 Chiffre aléatoire: 9
 Perdu! Le nombre etait 9.
 ```
-Rust permet l'encodage en `UTF-8`.
+>[!tip]-Rust permet l'encodage en `UTF-8`.
+>Donc, on peut aussi inclure des emojis dans nos variables.
+>Cependant, l'émoji est une variable `char`.
+>
+>Voici un exemple:
+>```Rust
+>fn main(){
+>    let emojiRire = '😂';
+>   println!("Emoji: {}",emojiRire)
+>}
+>```
+>Résultat:
+>```Bash
+>Emoji: 😂
+>```
+
 
 Source:
 https://rust-lang.org/
