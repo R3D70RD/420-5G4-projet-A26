@@ -3,12 +3,6 @@ title = "Gestion memoire"
 weight = 10
 +++
 
-
-## Stockage
-
-## Pointeurs
-
-
 ## Propriété (Ownership)
 
 Règles:
@@ -40,12 +34,17 @@ Donc, on utilise la variable `&` pour faire référence à `nom1` sans occuper d
 fn main() {
     let nom1 = String::from("Waheed");
     let nom2 = &nom1;
+    println!("Nom1: {}", nom1);
     println!("Nom2: {}", nom2);
-     println!("Nom2: {}", nom1);
-    // 
+     
 }
 ```
-## Le cycle de vie (lifetime)
+```Bash
+Nom1: Waheed
+Nom2: Waheed
+```
+
+Dans l'exemple en haut, on peut constaté que la variable `nom1` est encore utilisable, car on a emprunté la variable avec `&`.
 
 Source:
 https://anssi-fr.github.io/rust-guide/fr/unsafe/memory.html

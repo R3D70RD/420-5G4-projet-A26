@@ -4,11 +4,13 @@ weight = 1
 +++
 
 ## 1. Premier prompt LLm utilisé
-Pour commencer, ntore recherche, nous avons choisi de comparer les résultats fournis par deux modèle LLM(Gemini et Claude). Nos résultats ont été fusionné ensemble. Nous avons ensuite fait notre propre recherche manuellement.
+Pour commencer, ntore recherche, nous avons choisi de comparer les résultats fournis par un modèle LLM(Claude). Nous avons ensuite fait notre propre recherche manuellement.
 
 >[!info]
 >Explique, en termes simple et structuré, comment Rust est plus efficace pour la sécurité de la mémoire dans un projet au lieu  d'autres languages de programmation dans les projets de type  système d'exploitation ou dans  le backend d'un projet .
 ## Réponse du modèle (Claude):
+Version :Sonnet 5.5
+
 >[!info]-
 >Rust et la sécurité mémoire : pourquoi c'est plus efficace
 >1. Le problème de départ
@@ -161,12 +163,7 @@ Cependant, le modèle prend les informations de l'article et il se base sur les 
 ## Comparaison méthodologique:
 https://strapi.io/blog/rust-vs-other-programming-languages-what-sets-rust-apart
 
-En comparant avec uen recherche manuelle, j ai trouve un article qui explique la diff/rence
-
-
-
-
-
+En comparant avec uen recherche manuelle, j'ai trouvé un article qui explique la différence entre les langages de programmation et Claude.
 
 
 ## 3. Deuxième question:
