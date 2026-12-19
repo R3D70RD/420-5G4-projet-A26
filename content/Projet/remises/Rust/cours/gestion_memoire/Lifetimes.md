@@ -5,7 +5,9 @@ weight = 3
 
 # Durées de vie (Lifetimes)
 
-Les vies sont des régions de code pour lesquelles une référence doit être valide. Ces régions peuvent être complexes, parce qu'ils correspondent à des chemins d'exécution dans le programme. Il peut même y avoir des trous dans ces chemins d'exécution, comme il est possible d’invalider une référence tant qu’elle est réinitialisée avant qu’il ne soit de nouveau utilisé. Les types qui contiennent des références (ou prétendent) peuvent également être marqué avec des durées de vie afin que Rust puisse les empêcher d'être invalidé aussi.
+Une référence est comme un lien ou un raccourci vers une donnée. Rust s'assure que ce lien ne pointe jamais vers du vide (une donnée déjà supprimée). La durée de vie, c'est simplement la zone de code où ce lien reste sûr à utiliser.
+Ces régions peuvent être complexes, parce qu'ils correspondent à des chemins d'exécution dans le programme, pour que Rust soit content il faut lui redonner une nouvelle valeur valide avant de la réutiliser. 
+Les types qui contiennent des références (ou prétendent) peuvent également être marqué avec des durées de vie afin que Rust puisse les empêcher d'être invalidé aussi.
 
 --- 
 
@@ -141,3 +143,7 @@ fn main() {
 
 > [!attention]+ Faire attention!
 > Mieux vaut l'utiliser pour les données partagées entre threads que de l'utiliser dans toutes les parties de votre code. Cela évite de forcer `'static` juste pour contourer une erreur du borrow checker sur une variable locale. 
+
+### Référence
+
+[rust-lang.org](https://doc.rust-lang.org/nomicon/lifetimes.html)
