@@ -63,6 +63,9 @@ fn main() {
 }
 ```
 
+
+Pour voir plus de controle, veuillez regarder la documentation de Rust.
+
 Source:
 https://www.geeksforgeeks.org/rust/rust-switch-case/
 https://doc.rust-lang.org/rust-by-example/flow_control/while.html
