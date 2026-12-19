@@ -7,6 +7,8 @@ weight = 4
 La synthaxe de rust est plutot simple a comprendre et ce langage est similaire aux autres langues de programmation.
 
 ## Boucle for
+
+
 ``` Rust
 fn main() {
     let mut listeNoms = vec!["Bob", "Jonathan", "Marco"];
@@ -17,7 +19,11 @@ fn main() {
 }
 ```
 
+
+
+
 ## If/else
+Le structure de `If/else` sont similaire en Rust et en C++.
 ```Rust
 fn main() {
     let n = 5;
@@ -32,6 +38,7 @@ fn main() {
 }
 ```
 ## Match (équivalent de switch)
+Le structure de `match` est l'équivalent d'un switch case dans les autres langage de programmation. Cependant, la syntaxe est écrite de manière différente. 
 ```Rust
 fn main() {
     let num=3;
@@ -44,6 +51,7 @@ fn main() {
 }
 ```
 ## While
+Le structure de `While` sont similaire en Rust et en C++.
 ```Rust
 fn main() {
     let mut n = 1;
