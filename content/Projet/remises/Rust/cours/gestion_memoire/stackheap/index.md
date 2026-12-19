@@ -1,18 +1,19 @@
-
 +++
 title = "Stack et Heap"
-weight = 2
+weight = 4
 +++
+
 ## Stack vs Heap
 
 Pour comprendre pourquoi Rust est si populaire grâce à sa gestion de mémoire, il est très important de comprendre comment l'allocation de mémoire fonctionne parce que le code d'une application, les algorithmes, les fonctions, et la structure des données ont un impact sur les performances de l'application. 
 Le **Stack (pile)** et le **Heap (tas)** sont deux mécanismes fondamentaux de gestion de la mémoire. Ce n'est pas simplement une différence entre deux endroits où stocker des variables. C'est une différence dans la manière dont la mémoire est allouée, organisée, utilisée et libérée.
 
+![Segments mémoire d'un programme : code, données, heap et stack](memoire_segments.jpg)
 
 ### Comprendre la mémoire d'un programme 
 Premièrement, lorsqu'un programme est lancé, le système d'exploitation fournit un  espace adresse virtuel à cette application. Il est possible de voir l'espace utilisé en regardant le moniteur système présent dans la majorité des système d'exploitations.
 
-![[Pasted image 20261210234817.png]]<
+![Moniteur système montrant la mémoire utilisée par Obsidian](memoire_processus.png)
 > Par exemple, dans cette capture d'écran l'application Obsidian utilise environ 500 MiB de mémoire. 
 
 |Région|Fonction|
@@ -113,7 +114,7 @@ Ici :
 - `data` contient un pointeur vers cette allocation.
 
 Visualisation :
-![[Pasted image 20261211003854.png]]
+![Un pointeur sur la pile pointe vers la valeur allouée dans le tas](stack_heap_box.png)
 
 [conzit.com](https://conzit.com/post/mastering-ownership-in-rust-how-variables-define-memory-safety)
 
@@ -254,4 +255,11 @@ Dans le code si dessus :
 
 Rust impose également des règles concernant les références mutables et immutables pour prévenir les accès concurrents dangereux.
 
-> C'est une des raisons pour lesquelles Rust est particulièrement intéressant pour les systèmes et les logiciels bas niveau.
+> C'est une des raisons pour lesquelles Rust est particulièrement intéressant pour les systèmes et les 
+logiciels bas niveau.
+
+
+
+## Références
+
+[geekforgeeks.org](https://www.geeksforgeeks.org/dsa/stack-vs-heap-memory-allocation/)
